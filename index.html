@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BASENSI - Sistem Informasi Absensi untuk pencatatan kehadiran pegawai">
+    <title>BASENSI | Sistem Informasi Absensi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">BA<span>SENSI</span></div>
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#cara-penggunaan">Panduan</a>
+            <a href="#informasi">Informasi</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="badge">SISTEM INFORMASI ABSENSI</div>
+
+            <h1>
+                Selamat Datang di
+                <span>Sistem Informasi Absensi</span>
+            </h1>
+
+            <p>
+                Gunakan aplikasi ini untuk melakukan pencatatan kehadiran sesuai jadwal dan lokasi penugasan Anda.
+            </p>
+
+            <a href="https://script.google.com/macros/s/AKfycbyDXbMqO2986mj9xaHL0T51O1LHq1M4oGXQLsRA4lNiRh0e9_9lH3hlwdQ-u6Gv-bcg/exec"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+                Absen Sekarang
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+
+            <p class="hero-note">
+                Pastikan Anda menggunakan akun dan perangkat yang sesuai dengan ketentuan absensi.
+            </p>
+        </div>
+
+        <div class="hero-image">
+            <div class="clock-card">
+                <svg class="clock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                </svg>
+                <h2 id="clock">00:00:00</h2>
+                <p id="date">Memuat tanggal...</p>
+                <div class="status">Waktu saat ini</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARA PENGGUNAAN -->
+    <section class="features" id="cara-penggunaan">
+        <h2 class="section-title">Cara Penggunaan</h2>
+        <p class="section-desc">Ikuti langkah berikut untuk melakukan absensi.</p>
+
+        <div class="feature-container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <rect x="3" y="11" width="18" height="11" rx="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                </div>
+                <h3>Klik Tombol Absen</h3>
+                <p>Klik tombol "Absen Sekarang" untuk membuka halaman absensi.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M4 21v-1a7 7 0 0 1 14 0v1"/>
+                    </svg>
+                </div>
+                <h3>Masuk dengan Akun</h3>
+                <p>Masuk menggunakan akun yang terdaftar, jika diminta oleh sistem.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </div>
+                <h3>Lakukan Absensi</h3>
+                <p>Lakukan absensi sesuai jadwal dan lokasi penugasan. Pastikan proses berhasil.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFORMASI TAMBAHAN -->
+    <section class="info-section" id="informasi">
+        <div class="container">
+            <h2 class="section-title">Informasi Tambahan</h2>
+            <ul class="info-list">
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="18" rx="2"/>
+                        <path d="M16 2v4M8 2v4M3 10h18"/>
+                    </svg>
+                    Absensi mengikuti jadwal dan lokasi penugasan yang telah ditentukan.
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    Pastikan GPS perangkat aktif apabila diperlukan oleh aplikasi.
+                </li>
+                <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    Untuk bantuan teknis, hubungi pengelola aplikasi melalui saluran resmi instansi.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+        <h2>Siap Melakukan Absensi?</h2>
+        <p>Buka halaman absensi untuk mencatat kehadiran Anda.</p>
+        <a href="https://script.google.com/macros/s/AKfycbyDXbMqO2986mj9xaHL0T51O1LHq1M4oGXQLsRA4lNiRh0e9_9lH3hlwdQ-u6Gv-bcg/exec"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+            Absen Sekarang
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <p class="footer-app-name">Sistem Informasi Absensi</p>
+            <p class="footer-copyright">
+                &copy; <span id="current-year"></span>
+                <a href="https://foead.web.id" target="_blank" rel="noopener noreferrer">F Hasan Production</a>.
+                All rights reserved.
+            </p>
+            <p class="footer-tagline">Aplikasi pencatatan kehadiran pegawai</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
