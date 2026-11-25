@@ -221,7 +221,7 @@ nav a:hover {
 
 /* Features Section */
 .features {
-    padding: 72px 8%;
+    padding: 48px 8%;
     text-align: center;
 }
 
@@ -238,49 +238,54 @@ nav a:hover {
     margin-bottom: 44px;
 }
 
-.feature-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    max-width: 1000px;
+/* Usage Steps */
+.usage-steps {
+    list-style: none;
+    max-width: 680px;
     margin: 0 auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
 }
 
-.feature-card {
-    background: var(--bg-white);
-    padding: 36px 28px;
-    border-radius: 16px;
-    border: 1px solid var(--border);
-    transition: border-color 0.2s;
+.usage-steps li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
 }
 
-.feature-card:hover {
-    border-color: var(--primary);
+.usage-steps li:last-child {
+    border-bottom: none;
 }
 
-.feature-icon {
-    width: 48px;
-    height: 48px;
-    margin: 0 auto 20px;
-    color: var(--primary);
+.step-number {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
 }
 
-.feature-icon svg {
-    width: 100%;
-    height: 100%;
-}
-
-.feature-card h3 {
-    font-size: 16px;
+.step-content h3 {
+    font-size: 15px;
     font-weight: 600;
     color: var(--text-dark);
-    margin-bottom: 10px;
+    margin-bottom: 4px;
 }
 
-.feature-card p {
+.step-content p {
     font-size: 13px;
     color: var(--text-muted);
-    line-height: 1.7;
+    line-height: 1.6;
 }
 
 /* Info Section */
@@ -305,8 +310,8 @@ nav a:hover {
 .info-list li {
     display: flex;
     align-items: flex-start;
-    gap: 16px;
-    padding: 16px 0;
+    gap: 14px;
+    padding: 12px 0;
     font-size: 14px;
     color: var(--text-body);
     border-bottom: 1px solid var(--border);
