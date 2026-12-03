@@ -31,6 +31,9 @@ nav a:hover, .footer-copyright a:hover { color: var(--blue-dark); }
 .hero h1 { margin-bottom: 16px; font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; letter-spacing: -1.4px; line-height: 1.2; }
 .hero h1 span { display: block; background: linear-gradient(95deg, #4f46e5 4%, #9333ea 55%, #ec4899 100%); background-clip: text; color: transparent; -webkit-background-clip: text; }
 .hero p { max-width: 520px; margin-bottom: 24px; color: var(--muted); font-size: 13px; }
+.hero .hero-credit { margin: 12px 0 0; font-size: 11px; }
+.hero-credit a { color: #9333ea; font-weight: 600; text-decoration: none; }
+.hero-credit a:hover { color: var(--pink); text-decoration: underline; }
 .hero .hero-note { margin: 12px 0 0; font-size: 10px; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 20px; border: 0; border-radius: 9px; background: linear-gradient(105deg, #4f46e5, #9333ea 60%, #db2777); box-shadow: 0 9px 22px rgba(124,58,237,.23); color: #fff; font-size: 13px; font-weight: 600; text-decoration: none; transition: box-shadow .2s ease, transform .2s ease; }
