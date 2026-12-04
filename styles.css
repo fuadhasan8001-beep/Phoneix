@@ -52,35 +52,6 @@ nav a:hover, .footer-copyright a:hover { color: var(--blue-dark); }
 .status { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; padding: 5px 11px; border-radius: 999px; background: #e9fbf2; color: #07875d; font-size: 10px; font-weight: 600; }
 .status::before { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); content: ''; }
 
-.features { padding: 58px 20px 64px; text-align: center; }
-.section-title { margin-bottom: 6px; font-size: 23px; font-weight: 600; letter-spacing: -.5px; }
-.section-desc { margin-bottom: 26px; color: var(--muted); font-size: 12px; }
-.usage-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; width: min(100%, 800px); margin: 0 auto; list-style: none; text-align: left; }
-.usage-steps li { display: flex; align-items: flex-start; gap: 13px; min-height: 100px; margin-bottom: 14px; padding: 19px; border: 1px solid var(--line); border-radius: 15px; background: rgba(255,255,255,.88); box-shadow: 0 8px 24px rgba(55,48,163,.045); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
-.usage-steps li:hover { border-color: #c4b5fd; box-shadow: 0 14px 30px rgba(79,70,229,.11); transform: translateY(-3px); }
-.step-number { display: grid; flex: 0 0 32px; width: 32px; height: 32px; place-items: center; border: 0; border-radius: 11px; background: #eeeaff; color: #5b4be7; font-size: 12px; font-weight: 700; }
-.usage-steps li:nth-child(2) .step-number { background: #fff0f6; color: #db2777; }
-.usage-steps li:nth-child(3) .step-number { background: #fff3e8; color: #ea580c; }
-.usage-steps li:nth-child(4) .step-number { background: #e7fbf3; color: #059669; }
-.step-content h3 { margin: 1px 0 4px; font-size: 12px; font-weight: 600; }
-.step-content p { color: var(--muted); font-size: 11px; line-height: 1.6; }
-
-.info-section { padding: 52px 20px 56px; border-top: 1px solid #edeafa; background: linear-gradient(115deg, #f4f2ff, #fff8fb 55%, #fffaf2); }
-.info-section .section-title { margin-bottom: 20px; text-align: center; }
-.info-list { width: min(100%, 680px); margin: 0 auto; list-style: none; }
-.info-list li { display: flex; align-items: center; gap: 12px; padding: 12px 2px; border-bottom: 1px solid var(--line); color: var(--body); font-size: 11px; }
-.info-list li:last-child { border-bottom: 0; }
-.info-list li svg { flex: 0 0 19px; width: 19px; height: 19px; color: var(--blue); }
-.info-list li:nth-child(2) svg { color: var(--pink); }
-.info-list li:nth-child(3) svg { color: var(--orange); }
-
-.cta { position: relative; overflow: hidden; width: min(calc(100% - 40px), 1000px); margin: 48px auto; padding: 38px 20px; border-radius: 20px; background: linear-gradient(110deg, #4f46e5, #8b5cf6 54%, #ec4899); box-shadow: 0 18px 40px rgba(124,58,237,.2); color: #fff; text-align: center; }
-.cta::before { position: absolute; top: -85px; left: 8%; width: 180px; height: 180px; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; box-shadow: 0 0 0 22px rgba(255,255,255,.06), 0 0 0 44px rgba(255,255,255,.04); content: ''; }
-.cta h2 { position: relative; margin-bottom: 5px; font-size: 21px; font-weight: 600; }
-.cta p { position: relative; margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: 11px; }
-.cta .btn { position: relative; min-height: 42px; background: #fff; box-shadow: 0 6px 18px rgba(31,24,88,.16); color: #5b42c8; }
-.cta .btn:hover { box-shadow: 0 10px 24px rgba(31,24,88,.23); }
-
 footer { margin-top: auto; padding: 22px 20px; border-top: 1px solid var(--line); }
 .footer-container { text-align: center; }
 .footer-app-name { margin-bottom: 3px; font-size: 11px; font-weight: 600; }
@@ -104,13 +75,6 @@ footer { margin-top: auto; padding: 22px 20px; border-top: 1px solid var(--line)
     .hero p, .hero .hero-note { margin-right: auto; margin-left: auto; }
     .hero-image { flex: 0 0 auto; width: min(100%, 280px); height: 230px; }
     .clock-card { width: 215px; }
-    .features { padding: 46px 20px 52px; }
-    .section-title { font-size: 21px; }
-    .usage-steps { grid-template-columns: 1fr; max-width: 440px; }
-    .usage-steps li { padding: 14px 2px; }
-    .info-section { padding: 44px 20px 48px; }
-    .cta { width: calc(100% - 32px); margin: 34px auto; padding: 29px 16px; }
-    .cta h2 { font-size: 19px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
